@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1082084740150",
+    "project_id": "vichaarvaani",
+    "storage_bucket": "vichaarvaani.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082084740150:android:16d024697bd53788ba1c97",
+        "android_client_info": {
+          "package_name": "com.example.vichaar_vani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBe3-bIfRynKH62_sKgVBLzCTw2eUb67Qk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
